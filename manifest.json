@@ -1,0 +1,25 @@
+{
+  "name": "SIMPUL CABDIN MADIUN",
+  "short_name": "SIMPUL Madiun",
+  "description": "Sistem Informasi Surat Masuk & Disposisi Layanan Cabdin Madiun",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0A3D62",
+  "theme_color": "#0A3D62",
+  "icons": [
+    {
+      "src": "./logo_simpul_192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo_simpul_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
